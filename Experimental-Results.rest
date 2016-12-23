@@ -22,6 +22,8 @@ ASPEC
 | Limit-UNK        |            |           |            |           |
 +------------------+------------+-----------+------------+-----------+
 
+※ For Replace, only Zh➔Ja limited word2vec search space to K most frequent words in the vocabulary. 
+
 20161221
 --------
 - training
