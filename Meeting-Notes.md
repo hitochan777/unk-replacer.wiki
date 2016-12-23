@@ -33,3 +33,6 @@ the alignment is wrong. So we don't use (or first of all, store) these kinds of 
 
 `loquat/otsuki/model/NMT/ASPECJC/treebank/baseline+5000/w2v.large.m10.w5.s100.zh`)
 
+# 2016/12/24
+
+I ran experiment with small word2vec Chinese model (trained ~2.5M)
