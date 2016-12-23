@@ -1,5 +1,6 @@
 # 2016-12-22
 ## What I have done
+
 - Used replacement memory to replace word/phrase in a test data
 
 本 篇 `论述 了 使` 孩子 们 `的 “` ...
@@ -14,6 +15,13 @@ To begin with why the replacement like "的" ➔ "," exists?
 ```
 ('的', 'ある Ｇｒｏｖｅ') ➔ ('，', '，') freq = 1 
 ```
+
+We don't want such a common word to be replaced with some other words.
+There are basically two ways to handle this problem.
+
+- If a common word is aligned to a phrase which contains unknown words, there stands a high chance that
+the alignment is wrong. So we don't use (or first of all, store) these kinds of replacement to memory.
+- We only trust replacements that occurred more than a certain threshold.   
 
 `/pear/otsuki/freq.mono.large.zh` (15.9M sentences)
 
