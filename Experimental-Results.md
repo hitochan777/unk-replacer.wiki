@@ -19,13 +19,19 @@ ASPEC
 20161221
 --------
 - training
-| #tokens src: 22014405   of which 159682 (0.725352%) are unknown
-| #tokens tgt: 19298591   of which 288435 (1.494591%) are unknown
+ 
+ \# tokens src: 22014405   of which 159682 (0.725352%) are unknown
+ 
+ \# tokens tgt: 19298591   of which 288435 (1.494591%) are unknown
 
 - dev
-| #tokens src: 69250   of which 650 (0.938628%) are unknown
-| #tokens tgt: 61732   of which 966 (1.564829%) are unknown
+ 
+ \# tokens src: 69250   of which 650 (0.938628%) are unknown
+  
+ \# tokens tgt: 61732   of which 966 (1.564829%) are unknown
 
 - test
-| #tokens src: 69234   of which 647 (0.934512%) are unknown
-| #tokens tgt: 62440   of which 1060 (1.697630%) are unknown
+ 
+ \# tokens src: 69234   of which 647 (0.934512%) are unknown
+
+ \# tokens tgt: 62440   of which 1060 (1.697630%) are unknown
