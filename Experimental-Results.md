@@ -5,7 +5,7 @@ ASPEC
 | Method           |   Ja->Zh   |  Zh->Ja   |   Ja->En   |   En->Ja  |
 |------------------|:----------:|:---------:|:----------:|:---------:|
 | Nothing          |   [34.44](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161221)    |   42.57   |    22.85   |  32.61    |
-| [Jean+ 2015]     |   35.39    |           |            |           | 
+| [Jean+ 2015]     |   35.39    |           |            |  33.16    | 
 | Char2Char        |            |           |            |           | 
 | BPE              |   [20161224](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   43.93   |    23.56   |  34.23    |
 | Replace          |            |   43.07   |    23.97   |  32.79    |
@@ -15,6 +15,9 @@ ASPEC
 | Limit-BPE        |            |           |            |           |
 
 ※ For Replace, only Zh➔Ja limited word2vec search space to K most frequent words in the vocabulary. 
+
+20161118
+--------
 
 20161221
 --------
