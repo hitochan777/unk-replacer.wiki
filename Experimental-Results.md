@@ -45,3 +45,11 @@ ASPEC
 20161228
 --------
 Experiment of Limit-UNK
+
+- training
+  \# tokens src: 21982072   of which 126772 (0.576706%) are unknown
+  \#tokens tgt: 19274859   of which 232644 (1.206982%) are unknown
+
+- dev
+  \# tokens src: 69124   of which 488 (0.705978%) are unknown
+  \# tokens tgt: 62322   of which 864 (1.386348%) are unknown
