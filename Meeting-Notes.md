@@ -27,7 +27,7 @@ the alignment is wrong. So we don't use (or first of all, store) these kinds of 
 
  # of types having freq >= 5 is 437672
 
- (:code:`/loquat/otsuki/model/NMT/ASPECJC/treebank/baseline+5000/w2v.large.m5.w5.s100.zh`)
+ (`/loquat/otsuki/model/NMT/ASPECJC/treebank/baseline+5000/w2v.large.m5.w5.s100.zh`)
 
  # of types having freq >= 10 is 257917
 
