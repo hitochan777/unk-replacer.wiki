@@ -36,3 +36,5 @@ the alignment is wrong. So we don't use (or first of all, store) these kinds of 
 # 2016/12/24
 
 I ran experiment with small word2vec Chinese model (trained ~2.5M)
+
+# 2016/12/30
