@@ -37,4 +37,10 @@ the alignment is wrong. So we don't use (or first of all, store) these kinds of 
 
 I ran experiment with small word2vec Chinese model (trained ~2.5M)
 
-# 2016/12/30
+# 2016/12/31
+
+Trained word2vec models where min_count > 0:
+
+The model with min_count=5 is located at `/otsuki/model/word2vec/w2v.m5.w5.s100.en`
+
+The model with min_count=10 is located at `/otsuki/model/word2vec/w2v.m10.w5.s100.en`
