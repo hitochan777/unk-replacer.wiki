@@ -8,7 +8,7 @@ ASPEC
 | [Jean+ 2015]     |   35.39    |           |            |  33.16    | 
 | Char2Char        |            |           |            |           | 
 | BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   43.93   |    23.56   |  34.23    |
-| Replace          |            |   43.07   |    23.97   |  32.79    |
+| Replace          |  [20161227](https://google.com)  |   43.07   |    23.97   |  32.79    |
 | All-UNK          |            |           |            |           |
 | All-BPE          |            |   43.39   |            |           | 
 | Limit-UNK        |  20161228  |           |            |           |
