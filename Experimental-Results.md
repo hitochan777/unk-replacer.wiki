@@ -45,7 +45,7 @@ ASPEC
 
 20161227
 --------
-Replace on ASPEC-JC
+Replace on ASPEC-JC. Since I didn't use TITAN, I restricted the batch size to 32, instead of 64.
 
 20161228
 --------
