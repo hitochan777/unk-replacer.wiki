@@ -66,3 +66,19 @@ Experiment of Limit-UNK
 Used `/loquat/otsuki/model/NMT/ASPEC-JC/treebank/baseline+5000/w2v.large.m5.w5.s100.zh`.
 
 Raw: bleu:33.760326%    41818/61825[67.639304%] 24310/59718[40.707994%] 15256/57611[26.481054%] 9889/55506[17.816092%] size of cand/ref: 61825/61732[1.001507]
+
+20170101
+--------
+Experiment of Limit-UNK for ASPEC-JE
+
+- training
+
+  \# tokens src: 28602218   of which 195511 (0.683552%) are unknown
+
+  \#tokens tgt: 26570723   of which 508796 (1.914875%) are unknown
+
+- dev
+
+  \# tokens src: 47164   of which 446 (0.945637%) are unknown
+
+  \# tokens tgt: 44549   of which 669 (1.501717%) are unknown
