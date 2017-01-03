@@ -11,7 +11,7 @@ ASPEC
 | Replace          |  [20161227](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   43.07   |    23.97   |  32.79    |
 | Limit(0)-UNK          |            |           |            |           |
 | Limit(0)-BPE          |            |   43.39   |            |           | 
-| Limit(5)-UNK        |  [20161228](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |           |   [20170101](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |           |
+| Limit(5)-UNK        |  [34.41](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |           |   [20170101](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |           |
 | Limit(5)-BPE        |            |           |            |           |
 
 ※ For Replace, only Ja⇔Zh limited word2vec search space to K most frequent words in the vocabulary. 
