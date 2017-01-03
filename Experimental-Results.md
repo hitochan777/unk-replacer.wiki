@@ -14,7 +14,7 @@ ASPEC
 | Limit-UNK        |  [20161228](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |           |   [20170101](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |           |
 | Limit-BPE        |            |           |            |           |
 
-※ For Replace, only Zh➔Ja limited word2vec search space to K most frequent words in the vocabulary. 
+※ For Replace, only Ja⇔Zh limited word2vec search space to K most frequent words in the vocabulary. 
 
 20161118
 --------
