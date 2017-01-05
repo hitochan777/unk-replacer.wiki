@@ -10,7 +10,7 @@ ASPEC
 | BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   43.93   |    23.56   |  34.23    |
 | Replace          |  [20161227](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   43.07   |    23.97   |  32.79    |
 | Replace(Limit(5))          |            |           |            |           |
-| Limit(5)-UNK        |  [34.41](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |           |   [20170101](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |           |
+| Limit(5)-UNK        |  [34.41](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |          20170104 |   [20170101](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |           |
 | Limit(5)-UNK + Number          |            |           |            |           |
 ※ For Replace, only Ja⇔Zh limited word2vec search space to K most frequent words in the vocabulary. 
 
@@ -67,7 +67,7 @@ Raw: bleu:33.760326%    41818/61825[67.639304%] 24310/59718[40.707994%] 15256/57
 
 20170101
 --------
-Experiment of Limit-UNK for ASPEC-JE
+Experiment of Limit(5)-UNK for ASPEC-JE
 
 - training
 
@@ -80,3 +80,19 @@ Experiment of Limit-UNK for ASPEC-JE
   \# tokens src: 47164   of which 446 (0.945637%) are unknown
 
   \# tokens tgt: 44549   of which 669 (1.501717%) are unknown
+
+20170104
+--------
+Experiment of Limit(5)-UNK for ASPEC-CJ
+
+- training
+
+  \# tokens src: 19281936   of which 222478 (1.153816%) are unknown
+
+  \#tokens tgt: 21973647   of which 125520 (0.571230%) are unknown
+
+- dev
+
+  \# tokens src: 62361   of which 838 (1.343789%) are unknown
+
+  \# tokens tgt: 69110   of which 492 (0.711909%) are unknown
