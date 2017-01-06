@@ -4,7 +4,7 @@ ASPEC
 
 | Method           |   Ja->Zh   |  Zh->Ja   |   Ja->En   |   En->Ja  |
 |------------------|:----------:|:---------:|:----------:|:---------:|
-| Nothing          |   [34.44](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161221)    |   42.57   |    [22.85](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161110)   |  [32.61](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161118)    |
+| Nothing          |   [34.44](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161221)    |   [42.57](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161026.2)   |    [22.85](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161110)   |  [32.61](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161118)    |
 | [Jean+ 2015]     |   35.39    |  43.37   | 23.52  |  33.16    | 
 | Char2Char        |            |           |            |           | 
 | BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   43.93   |    23.56   |  34.23    |
@@ -16,6 +16,10 @@ ASPEC
 ※ For Replace, only Ja⇔Zh limited word2vec search space to K most frequent words in the vocabulary. 
 
 ※ The dictionaries used for [Jean+ 2015] and Replace are the ones obtained from aligning both training and dev data for NMT. For Limit(5)-UNK, Chu-san's large dictionaries were used.
+
+20161026.2
+--------
+
 20161110
 --------
 
