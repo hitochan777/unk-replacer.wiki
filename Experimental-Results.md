@@ -43,11 +43,13 @@ ASPEC
 - 266/648(0.410494) words were back-substituted
 - 72 words are copied because of no dictionary entry
 
-This statistics is somewhat inaccurate because it does not take into account the replaced words which are translated to UNK symbols. But the fact that many of the replaced words are translated to UNK symbols suggests
-that the replacement is not good. 
+Attention is not good??
+This statistics is somewhat inaccurate because it does not take into account the replaced words which are translated to UNK symbols. 
 
 20161209
 --------
+627/727(0.862448) words were back-substituted 
+187 words are copied because of no dictionary entry
 
 20161221
 --------
