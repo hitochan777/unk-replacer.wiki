@@ -14,6 +14,9 @@ ASPEC
 | Limit(5)-UNK + Number          |            |           |            |           |
 ※ For Replace, only Ja⇔Zh limited word2vec search space to K most frequent words in the vocabulary. 
 
+20161110
+--------
+
 20161118
 --------
 
