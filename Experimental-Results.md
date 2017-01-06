@@ -96,3 +96,19 @@ Experiment of Limit(5)-UNK for ASPEC-CJ
   \# tokens src: 62361   of which 838 (1.343789%) are unknown
 
   \# tokens tgt: 69110   of which 492 (0.711909%) are unknown
+
+20170106
+--------
+Experiment of Limit(5)-UNK for ASPEC-EJ
+
+- training
+
+  \# tokens src: 26583837   of which 466828 (1.756060%) are unknown
+
+  \#tokens tgt: 28548689   of which 195388 (0.684403%) are unknown
+
+- dev
+
+  \# tokens src: 44583   of which 619 (1.388422%) are unknown
+
+  \# tokens tgt: 47093   of which 461 (0.978914%) are unknown
