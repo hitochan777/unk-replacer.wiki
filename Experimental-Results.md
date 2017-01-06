@@ -12,7 +12,9 @@ ASPEC
 | Replace(Limit(5))          |            |           |            |           |
 | Limit(5)-UNK        |  [35.07](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |          [20170104](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170104) |   [23.42](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |  [20170106](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
+
 ※ For Replace, only Ja⇔Zh limited word2vec search space to K most frequent words in the vocabulary. 
+
 ※ The dictionaries used for [Jean+ 2015] and Replace are the ones obtained from aligning both training and dev data for NMT. For Limit(5)-UNK, Chu-san's large dictionaries were used.
 20161110
 --------
