@@ -8,7 +8,7 @@ ASPEC
 | [Jean+ 2015]     |   35.39    |  43.37   | 23.52  |  33.16    | 
 | Char2Char        |            |           |            |           | 
 | BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   [43.93](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161029)   |    [23.56](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161112)   |  [34.23](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161121)    |
-| Replace          |  [20161227](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   [43.08](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161209)   |    [23.94](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161127)   |  [32.81](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161124)    |
+| Replace          |  [34.76](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   [43.08](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161209)   |    [23.94](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161127)   |  [32.81](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161124)    |
 | Replace(Limit(5))          |            |           |   [20170107](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [20170108](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
 | Limit(5)-UNK        |  [35.07](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |          [43.30](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170104) |   [23.42](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |  [20170106](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
@@ -79,7 +79,11 @@ This statistics is somewhat inaccurate because it does not take into account the
 
 20161227
 --------
-Replace on ASPEC-JC. Since I didn't use TITAN, I restricted the batch size to 32, instead of 64.
+Replace on ASPEC-JC.
+
+485/585(0.829060) words were back-substituted
+
+162 words are copied because of no dictionary entry
 
 20161228
 --------
