@@ -9,7 +9,7 @@ ASPEC
 | Char2Char        |            |           |            |           | 
 | BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   [43.93](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161029)   |    [23.56](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161112)   |  [34.23](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161121)    |
 | Replace          |  [34.76](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   [43.08](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161209)   |    [23.94](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161127)   |  [32.81](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161124)    |
-| Replace(Limit(5))          |            |           |   [20170107](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [20170108](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
+| Replace(Limit(5))          |  [20170110](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110)  |           |   [20170107](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [20170108](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
 | Limit(5)-UNK        |  [35.07](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |          [43.30](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170104) |   [23.42](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |  [20170106](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 
@@ -192,3 +192,19 @@ Experiment of Replace(Limit(5)) for ASPEC-EJ
   \# tokens src: 44633   of which 874 (1.958192%) are unknown
 
   \# tokens tgt: 47400   of which 531 (1.120253%) are unknown
+
+20170110
+--------
+Experiment of Replace(Limit(5)) for ASPEC-JC
+
+- training
+
+  \# tokens src: 22014405   of which 143247 (0.650697%) are unknown
+
+  \#tokens tgt: 19298591   of which 267266 (1.384899%) are unknown
+
+- dev
+
+  \# tokens src: 69234   of which 586 (0.846405%) are unknown
+
+  \# tokens tgt: 62440   of which 993 (1.590327%) are unknown
