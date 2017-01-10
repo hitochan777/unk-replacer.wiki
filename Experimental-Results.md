@@ -16,7 +16,7 @@ ASPEC
 
 ※ For Replace, only Ja⇔Zh limited word2vec search space to 10,000 most frequent words in the vocabulary. 
 
-※ The dictionaries used for [Jean+ 2015] and Replace are the ones obtained from aligning both training and dev data for NMT. For Limit(5)-UNK, Chu-san's large dictionaries were used.
+※ The dictionaries used for Replace are the ones obtained from aligning both training and dev data for NMT. For Limit(5)-UNK, Chu-san's large dictionaries were used.
 
 ※ Replace only takes f2e dictionary into account whereas Limit(5)-UNK takes both directions into account. This needs to be consistent.
 
