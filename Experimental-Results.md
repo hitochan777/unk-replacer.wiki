@@ -108,6 +108,7 @@ Used `/loquat/otsuki/model/NMT/ASPEC-JC/treebank/baseline+5000/w2v.large.m5.w5.s
 Raw: bleu:33.760326%    41818/61825[67.639304%] 24310/59718[40.707994%] 15256/57611[26.481054%] 9889/55506[17.816092%] size of cand/ref: 61825/61732[1.001507]
 
 200/225(0.888889) words were back-substituted
+
 27 words are copied because of no dictionary entry 
 
 20170101
@@ -167,6 +168,7 @@ Experiment of Limit(5)-UNK for ASPEC-EJ
   \# tokens tgt: 47093   of which 461 (0.978914%) are unknown
 
 341/427(0.798595) words were back-substituted
+
 23 words are copied because of no dictionary entry
 
 20170107
@@ -186,6 +188,7 @@ Experiment of Replace(Limit(5)) for ASPEC-JE
   \# tokens tgt: 44633   of which 888 (1.989559%) are unknown
 
 126/182(0.692308) words were back-substituted
+
 7 words are copied because of no dictionary entry
 
 20170108
@@ -205,6 +208,7 @@ Experiment of Replace(Limit(5)) for ASPEC-EJ
   \# tokens tgt: 47400   of which 531 (1.120253%) are unknown
 
 341/427(0.798595) words were back-substituted
+
 23 words are copied because of no dictionary entry
 
 20170110
