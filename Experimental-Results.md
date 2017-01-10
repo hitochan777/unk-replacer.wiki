@@ -9,7 +9,7 @@ ASPEC
 | Char2Char        |            |           |            |           | 
 | BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   [43.93](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161029)   |    [23.56](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161112)   |  [34.23](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161121)    |
 | Replace          |  [34.76](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   [43.08](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161209)   |    [23.94](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161127)   |  [32.81](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161124)    |
-| Replace(Limit(5))          |  [20170110](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110)  |           |   [20170107](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [20170108](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
+| Replace(Limit(5))          |  [20170110](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110)  |           |   [23.75](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [20170108](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
 | Limit(5)-UNK        |  [35.07](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |          [43.30](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170104) |   [23.42](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |  [20170106](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 
@@ -176,6 +176,9 @@ Experiment of Replace(Limit(5)) for ASPEC-JE
   \# tokens src: 47400   of which 523 (1.103376%) are unknown
 
   \# tokens tgt: 44633   of which 888 (1.989559%) are unknown
+
+126/182(0.692308) words were back-substituted
+7 words are copied because of no dictionary entry
 
 20170108
 --------
