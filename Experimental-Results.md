@@ -5,7 +5,7 @@ ASPEC
 | Method           |   Ja->Zh   |  Zh->Ja   |   Ja->En   |   En->Ja  |
 |------------------|:----------:|:---------:|:----------:|:---------:|
 | Nothing          |   [34.44](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161221)    |   [42.57](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161026.2)   |    [22.85](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161110)   |  [32.61](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161118)    |
-| [Jean+ 2015] \( Small dict )     |   35.39    |  43.37   | 23.52  |  33.16    |
+| [Jean+ 2015] \( dict from training data )     |   35.39    |  43.37   | 23.52  |  33.16    |
 | [Jean+ 2015] \( Chu-san dict )    | 35.33    | 43.44   | 23.59   | 33.22   |
 | [Jean+ 2015] \( Chu-san dict + both direction)    |   35.34  | 43.43  |  23.58  | 33.22 |
 | Char2Char        |            |           |            |           | 
