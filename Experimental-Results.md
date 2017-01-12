@@ -11,7 +11,7 @@ ASPEC
 | Char2Char        |            |           |            |           | 
 | BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   [43.93](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161029)   |    [23.56](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161112)   |  [34.23](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161121)    |
 | Replace          |  [34.76](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   [43.08](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161209)   |    [23.94](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161127)   |  [32.81](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161124)    |
-| Replace(Limit(5))          |  [20170110](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110)  |  [20170110.2](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110.2)         |   [23.75](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [20170108](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
+| Replace(Limit(5))          |  [20170110](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110)  |  [20170110.2](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110.2)         |   [23.75](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [32.98](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
 | Limit(5)-UNK        |  [35.07](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |          [43.30](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170104) |   [23.42](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |  [33.11](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 
@@ -208,6 +208,8 @@ Experiment of Replace(Limit(5)) for ASPEC-EJ
   \# tokens tgt: 47400   of which 531 (1.120253%) are unknown
 
 Used KNMT with nb_step_ratio = 2.0
+180/251(0.717131) words were back-substituted
+24 words are copied because of no dictionary entry
 
 20170110
 --------
