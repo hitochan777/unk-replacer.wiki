@@ -207,9 +207,7 @@ Experiment of Replace(Limit(5)) for ASPEC-EJ
 
   \# tokens tgt: 47400   of which 531 (1.120253%) are unknown
 
-341/427(0.798595) words were back-substituted
-
-23 words are copied because of no dictionary entry
+Used KNMT with nb_step_ratio = 2.0
 
 20170110
 --------
