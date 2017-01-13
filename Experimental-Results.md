@@ -12,6 +12,7 @@ ASPEC
 | Replace(Limit(5))          |  [*35.11](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110)  |  [*43.16](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110.2)         |   [23.75](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [*32.98](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
 | Limit(5)-UNK        |  [35.07](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |          [43.30](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170104) |   [23.42](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |  [*33.19](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
+| Limit(5)-UNK (10K-10K)          |  20170113  |           |            |           |
 
 ※ For Replace, only Ja⇔Zh limited word2vec search space to 10,000 most frequent words in the vocabulary. 
 
@@ -247,3 +248,21 @@ Experiment of Replace(Limit(5)) for ASPEC-CJ
 
 119/142(0.838028) words were back-substituted
 7 words are copied because of no dictionary entry
+
+20170113
+--------
+
+Experiment of Multi(5) for ASPEC-JC
+vocabulary size is 10K-10K
+
+- training
+
+  \# tokens src: 21847675   of which 520195 (2.381009%) are unknown
+
+  \#tokens tgt: 19166225   of which 593094 (3.094475%) are unknown
+
+- dev
+
+  \# tokens src: 68696   of which 1642 (2.390241%) are unknown
+
+  \# tokens tgt: 61962   of which 1946 (3.140635%) are unknown
