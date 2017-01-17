@@ -113,7 +113,9 @@ Experiment of Limit-UNK
   \# tokens tgt: 62322   of which 864 (1.386348%) are unknown
 
 - test
+
   \# tokens src: 69240   of which 425 (0.613807%) are unknown (mem_min_freq=1) 
+
   \# tokens src: 69250   of which 377 (0.544404%) are unknown (mem_min_freq=3)
 20170101
 --------
