@@ -44,3 +44,8 @@ Trained word2vec models where min_count > 0:
 The model with min_count=5 is located at `/otsuki/model/word2vec/w2v.m5.w5.s100.en`
 
 The model with min_count=10 is located at `/otsuki/model/word2vec/w2v.m10.w5.s100.en`
+
+# 2017/01/17
+
+It turned out that I was using `/loquat/otsuki/model/word2vec/w2v.large.m5.w5.s100.ja` trained by `/orange/otsuki/data/data.mono.big.ja` (22,406,837 lines) for Replace(Limit(5)) and Limit(5)-UNK.
+Replace used `/loquat/otsuki/model/NMT/ASPEC-JE/word2vec.model.ja` trained by `/loquat/otsuki/data/NMT/ASPEC-EJ/mono.ja` (52,608,384 lines). Obviously the latter one has more than double the size as the former one.
