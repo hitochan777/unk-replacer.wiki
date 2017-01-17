@@ -6,7 +6,7 @@ ASPEC
 |------------------|:----------:|:---------:|:----------:|:---------:|
 | Nothing          |   [34.44](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161221)    |   [42.57](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161026.2)   |    [22.85](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161110)   |  [*32.64](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161118)    |
 | [Jean+ 2015]     |   35.34  | 43.43  |  23.58  | *33.19 |
-| Char2Char        |  [20170113.2](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170113.2)          |           |            |           | 
+| Char2Char        |  [20170113.2](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170113.2)          |           | [20170113.3](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170113.3)           |           | 
 | BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   [43.93](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161029)   |    [23.56](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161112)   |  [*34.16](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161121)    |
 | Replace          |  [34.76](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   [43.08](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161209)   |    [23.94](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161127)   |  [32.81](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161124)    |
 | Replace(Limit(5))          |  [*35.11](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110)  |  [*43.16](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110.2)         |   [23.75](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [*32.98](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
@@ -274,3 +274,9 @@ vocabulary size is 10K-10K
 1312/1392(0.942529) words were back-substituted
 
 59 words are copied because of no dictionary entry
+
+20170113.2
+----------
+
+20170113.3
+----------
