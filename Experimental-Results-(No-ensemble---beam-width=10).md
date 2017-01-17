@@ -4,16 +4,16 @@ ASPEC
 
 | Method           |   Ja->Zh   |  Zh->Ja   |   Ja->En   |   En->Ja  |
 |------------------|:----------:|:---------:|:----------:|:---------:|
-| Nothing          |   [34.44](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161221)    |   [42.57](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161026.2)   |    [22.85](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161110)   |  [*32.64](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161118)    |
+| Nothing          |   [34.44](#20161221)    |   [42.57](#20161026.2)   |    [22.85](#20161110)   |  [*32.64](#20161118)    |
 | [Jean+ 2015]     |   35.34  | 43.43  |  23.58  | *33.19 |
-| Char2Char        |  [20170113.2](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170113.2)          |           | [20170113.3](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170113.3)           | [20170117](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170117)           | 
-| BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   [43.93](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161029)   |    [23.56](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161112)   |  [*34.16](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161121)    |
-| Replace          |  [34.76](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   [43.08](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161209)   |    [23.94](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161127)   |  [32.81](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161124)    |
-| Replace(Limit(5))          |  [*35.11](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110)  |  [*43.16](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110.2)         |   [23.75](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [*32.98](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
-| Limit(5)-UNK        |  [35.07](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |          [43.30](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170104) |   [23.42](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |  [*33.19](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170106)         |
+| Char2Char        |  [20170113.2](#20170113.2)          |           | [20170113.3](#20170113.3)           | [20170117](#20170117)           | 
+| BPE              |   [34.82](#20161224)         |   [43.93](#20161029)   |    [23.56](#20161112)   |  [*34.16](#20161121)    |
+| Replace          |  [34.76](#20161227)  |   [43.08](#20161209)   |    [23.94](#20161127)   |  [32.81](#20161124)    |
+| Replace(Limit(5))          |  [*35.11](#20170110)  |  [*43.16](#20170110.2)         |   [23.75](#20170107)     | [*32.98](#20170108)  |
+| Limit(5)-UNK        |  [35.07](#20161228)  |          [43.30](#20170104) |   [23.42](#20170101)         |  [*33.19](#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK + 語尾分割          |            |           |            |           |
-| Limit(5)-UNK (10K-10K)          |  [*33.84](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170113)  |           |            |           |
+| Limit(5)-UNK (10K-10K)          |  [*33.84](#20170113)  |           |            |           |
 
 ※ For Replace, only Ja⇔Zh limited word2vec search space to 10,000 most frequent words in the vocabulary. 
 
@@ -44,16 +44,9 @@ ASPEC
 
 20161127
 --------
-- 266/648(0.410494) words were back-substituted
-- 72 words are copied because of no dictionary entry
-
-Attention is not good??
-This statistics is somewhat inaccurate because it does not take into account the replaced words which are translated to UNK symbols. 
 
 20161209
 --------
-627/727(0.862448) words were back-substituted 
-187 words are copied because of no dictionary entry
 
 20161221
 --------
@@ -83,10 +76,6 @@ This statistics is somewhat inaccurate because it does not take into account the
 --------
 Replace on ASPEC-JC.
 
-485/585(0.829060) words were back-substituted
-
-162 words are copied because of no dictionary entry
-
 20161228
 --------
 Experiment of Limit-UNK
@@ -106,14 +95,6 @@ Experiment of Limit-UNK
 - test
   \# tokens src: 69240   of which 425 (0.613807%) are unknown
 
-Used `/loquat/otsuki/model/NMT/ASPEC-JC/treebank/baseline+5000/w2v.large.m5.w5.s100.zh`.
-
-Raw: bleu:33.760326%    41818/61825[67.639304%] 24310/59718[40.707994%] 15256/57611[26.481054%] 9889/55506[17.816092%] size of cand/ref: 61825/61732[1.001507]
-
-200/225(0.888889) words were back-substituted
-
-27 words are copied because of no dictionary entry 
-
 20170101
 --------
 Experiment of Limit(5)-UNK for ASPEC-JE
@@ -129,10 +110,6 @@ Experiment of Limit(5)-UNK for ASPEC-JE
   \# tokens src: 47164   of which 446 (0.945637%) are unknown
 
   \# tokens tgt: 44549   of which 669 (1.501717%) are unknown
-
-162/221(0.733032) words were back-substituted
-
-11 words are copied because of no dictionary entry
 
 20170104
 --------
@@ -150,10 +127,6 @@ Experiment of Limit(5)-UNK for ASPEC-CJ
 
   \# tokens tgt: 69110   of which 492 (0.711909%) are unknown
 
-204/230(0.886957) words were back-substituted
-
-8 words are copied because of no dictionary entry
-
 20170106
 --------
 Experiment of Limit(5)-UNK for ASPEC-EJ
@@ -169,10 +142,6 @@ Experiment of Limit(5)-UNK for ASPEC-EJ
   \# tokens src: 44583   of which 619 (1.388422%) are unknown
 
   \# tokens tgt: 47093   of which 461 (0.978914%) are unknown
-
-341/427(0.798595) words were back-substituted
-
-23 words are copied because of no dictionary entry
 
 20170107
 --------
@@ -190,10 +159,6 @@ Experiment of Replace(Limit(5)) for ASPEC-JE
 
   \# tokens tgt: 44633   of which 888 (1.989559%) are unknown
 
-126/182(0.692308) words were back-substituted
-
-7 words are copied because of no dictionary entry
-
 20170108
 --------
 Experiment of Replace(Limit(5)) for ASPEC-EJ
@@ -209,10 +174,6 @@ Experiment of Replace(Limit(5)) for ASPEC-EJ
   \# tokens src: 44633   of which 874 (1.958192%) are unknown
 
   \# tokens tgt: 47400   of which 531 (1.120253%) are unknown
-
-Used KNMT with nb_step_ratio = 2.0
-180/251(0.717131) words were back-substituted
-24 words are copied because of no dictionary entry
 
 20170110
 --------
@@ -230,10 +191,6 @@ Experiment of Replace(Limit(5)) for ASPEC-JC
 
   \# tokens tgt: 62440   of which 993 (1.590327%) are unknown
 
-123/160(0.768750) words were back-substituted
-
-19 words are copied because of no dictionary entry
-
 20170110.2
 --------
 Experiment of Replace(Limit(5)) for ASPEC-CJ
@@ -249,9 +206,6 @@ Experiment of Replace(Limit(5)) for ASPEC-CJ
   \# tokens src: 62440   of which 962 (1.540679%) are unknown
 
   \# tokens tgt: 69234   of which 574 (0.829072%) are unknown
-
-119/142(0.838028) words were back-substituted
-7 words are copied because of no dictionary entry
 
 20170113
 --------
@@ -274,10 +228,6 @@ vocabulary size is 10K-10K
 - test
 
   \# tokens src: 69011   of which 1614 (2.338758%) are unknown
-
-1312/1392(0.942529) words were back-substituted
-
-59 words are copied because of no dictionary entry
 
 20170113.2
 ----------
