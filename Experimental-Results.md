@@ -270,3 +270,7 @@ vocabulary size is 10K-10K
 - test
 
   \# tokens src: 69011   of which 1614 (2.338758%) are unknown
+
+1312/1392(0.942529) words were back-substituted
+
+59 words are copied because of no dictionary entry
