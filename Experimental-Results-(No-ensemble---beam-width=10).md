@@ -70,7 +70,11 @@ ASPEC
 
 20161224
 --------
+BPE on ASPEC-JC
 
+- test
+
+ \# tokens src: 70840   of which 1 (0.001412%) are unknown
 
 20161227
 --------
