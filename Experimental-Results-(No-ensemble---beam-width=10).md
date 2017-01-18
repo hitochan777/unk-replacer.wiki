@@ -10,7 +10,7 @@ ASPEC
 | BPE              |   [31.52](#20161224)         |   [39.55](#20161029)   |    [21.50](#20161112)   |  [30.41](#20161121)    |
 | Replace          |  [31.23](#20161227)  |   [39.03](#20161209)   |    [TBA](#20161127)   |  [TBA](#20161124)    |
 | Replace(Limit(5))          |  [TBA](#20170110)  |  [TBA](#20170110.2)         |   [TBA(old)](#20170107), [TBA(new)](#20170118)     | [TBA](#20170108)  |
-| Limit(5)-UNK        |  [31.65](#20161228)  |          [40.22](#20170104) |   [TBA(old)](#20170101), [TBA(new)](#20170117.2)         |  [TBA](#20170106)         |
+| Limit(5)-UNK        |  [31.65](#20161228)  |          [40.22](#20170104) |   [21.54](#20170101), [TBA(new)](#20170117.2)         |  [TBA](#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK + 語尾分割          |            |           |            |           |
 | Limit(5)-UNK (10K-10K)          |  [31.39](#20170113)  |           |            |           |
@@ -161,6 +161,12 @@ Experiment of Limit(5)-UNK for ASPEC-JE
 - test
 
   \# tokens src: 47666   of which 438 (0.918894%) are unknown
+
+- Before
+
+153/215(0.711628) words were back-substituted
+
+10 words are copied because of no dictionary entry
 
 20170104
 --------
