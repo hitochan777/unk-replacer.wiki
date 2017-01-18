@@ -157,6 +157,10 @@ Experiment of Limit(5)-UNK for ASPEC-CJ
 
   \# tokens tgt: 69110   of which 492 (0.711909%) are unknown
 
+- test
+
+  \# tokens src: 61717   of which 731 (1.184439%) are unknown
+
 20170106
 --------
 Experiment of Limit(5)-UNK for ASPEC-EJ
