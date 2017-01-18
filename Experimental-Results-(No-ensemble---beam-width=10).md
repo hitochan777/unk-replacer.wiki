@@ -133,6 +133,11 @@ Experiment of Limit-UNK
   \# tokens src: 69240   of which 425 (0.613807%) are unknown (mem_min_freq=1) 
 
   \# tokens src: 69250   of which 377 (0.544404%) are unknown (mem_min_freq=3)
+
+186/225(0.826667) words were back-substituted
+
+25 words are copied because of no dictionary entry
+
 20170101
 --------
 Experiment of Limit(5)-UNK for ASPEC-JE
