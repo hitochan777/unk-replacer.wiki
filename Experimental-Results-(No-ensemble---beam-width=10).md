@@ -9,7 +9,7 @@ ASPEC
 | Char2Char        |  [29.54](#20170113.2)          |           | [20170113.3](#20170113.3)           | [20170117](#20170117)           | 
 | BPE              |   [31.52](#20161224)         |   [39.55](#20161029)   |    [21.50](#20161112)   |  [30.41](#20161121)    |
 | Replace          |  [31.25](#20161227)  |   [39.14](#20161209)   |    [21.78](#20161127)   |  [TBA](#20161124)    |
-| Replace(Limit(5))          |  [TBA](#20170110)  |  [TBA](#20170110.2)         |   [TBA(old)](#20170107), [TBA(new)](#20170118)     | [TBA](#20170108)  |
+| Replace(Limit(5))          |  [32.00](#20170110)  |  [TBA](#20170110.2)         |   [TBA(old)](#20170107), [TBA(new)](#20170118)     | [TBA](#20170108)  |
 | Limit(5)-UNK        |  [31.65](#20161228)  |          [40.22](#20170104) |   [21.54](#20170101), [TBA(new)](#20170117.2)         |  [TBA](#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK + 語尾分割          |            |           |            |           |
@@ -268,9 +268,9 @@ Experiment of Replace(Limit(5)) for ASPEC-JC
 
   \# tokens src: 69250   of which 363 (0.524188%) are unknown
 
-142/287(0.494774) words were back-substituted
+385/507(0.759369) words were back-substituted
 
-17 words are copied because of no dictionary entry
+58 words are copied because of no dictionary entry
 
 20170110.2
 --------
