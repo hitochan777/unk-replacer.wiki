@@ -277,13 +277,13 @@ vocabulary size is 10K-10K
 20170118
 --------
 
--train
+- train
 
    \# tokens src: 28792670   of which 218321 (0.758252%) are unknown
 
    \# tokens tgt: 26609718   of which 651491 (2.448320%) are unknown
 
--dev
+- dev
 
    \# tokens src: 47400   of which 507 (1.069620%) are unknown
 
