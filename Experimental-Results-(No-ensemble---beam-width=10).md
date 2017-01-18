@@ -290,7 +290,7 @@ Experiment of Replace(Limit(5)) for ASPEC-CJ
 
 - test
 
-   \# tokens src: 61732   of which 820 (1.328322%) are unknown
+   \# tokens src: 61732   of which 714 (1.156612%) are unknown
 
 122/146(0.835616) words were back-substituted
 46 words are copied because of no dictionary entry
