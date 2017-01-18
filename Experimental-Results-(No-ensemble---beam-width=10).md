@@ -61,6 +61,10 @@ ASPEC
 20161127
 --------
 
+- test
+
+   \# tokens src: 47674   of which 330 (0.692201%) are unknown
+
 20161209
 --------
 
@@ -154,6 +158,10 @@ Experiment of Limit(5)-UNK for ASPEC-JE
 
   \# tokens tgt: 44549   of which 669 (1.501717%) are unknown
 
+- test
+
+  \# tokens src: 47666   of which 438 (0.918894%) are unknown
+
 20170104
 --------
 Experiment of Limit(5)-UNK for ASPEC-CJ
@@ -209,6 +217,10 @@ Experiment of Replace(Limit(5)) for ASPEC-JE
   \# tokens src: 47400   of which 523 (1.103376%) are unknown
 
   \# tokens tgt: 44633   of which 888 (1.989559%) are unknown
+
+- test
+
+  \# tokens src: 47674   of which 471 (0.987960%) are unknown
 
 20170108
 --------
