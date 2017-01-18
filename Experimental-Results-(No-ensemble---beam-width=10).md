@@ -266,7 +266,7 @@ Experiment of Replace(Limit(5)) for ASPEC-JC
 
 - test
 
-  \# tokens src: 69250   of which 363 (0.524188%) are unknown
+  \# tokens src: 69250   of which 143 (0.206498%) are unknown
 
 385/507(0.759369) words were back-substituted
 
