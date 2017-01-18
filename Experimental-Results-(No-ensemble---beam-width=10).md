@@ -246,6 +246,10 @@ Experiment of Replace(Limit(5)) for ASPEC-EJ
 
   \# tokens tgt: 47400   of which 531 (1.120253%) are unknown
 
+- test
+
+  \# tokens src: 45002   of which 132 (0.293320%) are unknown
+
 20170110
 --------
 Experiment of Replace(Limit(5)) for ASPEC-JC
