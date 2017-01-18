@@ -13,7 +13,7 @@ ASPEC
 | Limit(5)-UNK        |  [31.65](#20161228)  |          [TBA](#20170104) |   [TBA(old)](#20170101), [TBA(new)](#20170117.2)         |  [TBA](#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK + 語尾分割          |            |           |            |           |
-| Limit(5)-UNK (10K-10K)          |  [TBA](#20170113)  |           |            |           |
+| Limit(5)-UNK (10K-10K)          |  [31.39](#20170113)  |           |            |           |
 
 ※ For Replace, only Ja⇔Zh limited word2vec search space to 10,000 most frequent words in the vocabulary. 
 
@@ -270,6 +270,10 @@ vocabulary size is 10K-10K
 - test
 
   \# tokens src: 69011   of which 1614 (2.338758%) are unknown
+
+1312/1424(0.921348) words were back-substituted
+
+57 words are copied because of no dictionary entry
 
 20170113.2
 ----------
