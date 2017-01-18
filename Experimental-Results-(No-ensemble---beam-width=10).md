@@ -96,6 +96,10 @@ BPE on ASPEC-JC
 --------
 Replace on ASPEC-JC.
 
+- test
+
+   \# tokens src: 69250   of which 65 (0.093863%) are unknown
+
 20161228
 --------
 Experiment of Limit-UNK
@@ -212,6 +216,10 @@ Experiment of Replace(Limit(5)) for ASPEC-JC
   \# tokens src: 69234   of which 586 (0.846405%) are unknown
 
   \# tokens tgt: 62440   of which 993 (1.590327%) are unknown
+
+- test
+
+  \# tokens src: 69250   of which 363 (0.524188%) are unknown
 
 20170110.2
 --------
