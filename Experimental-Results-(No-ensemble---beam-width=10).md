@@ -8,8 +8,8 @@ ASPEC
 | [Jean+ 2015]     |  31.56   | 39.48  | 21.68  | 30.33 |
 | Char2Char        |  [29.54](#20170113.2)          |           | [20170113.3](#20170113.3)           | [20170117](#20170117)           | 
 | BPE              |   [31.52](#20161224)         |   [39.55](#20161029)   |    [21.50](#20161112)   |  [30.41](#20161121)    |
-| Replace          |  [31.23](#20161227)  |   [TBA](#20161209)   |    [TBA](#20161127)   |  [TBA](#20161124)    |
-| Replace(Limit(5))          |  [32.06](#20170110)  |  [TBA](#20170110.2)         |   [TBA(old)](#20170107), [TBA(new)](#20170118)     | [TBA](#20170108)  |
+| Replace          |  [31.23](#20161227)  |   [39.03](#20161209)   |    [TBA](#20161127)   |  [TBA](#20161124)    |
+| Replace(Limit(5))          |  [32.06](#20170110)  |  [39.79](#20170110.2)         |   [TBA(old)](#20170107), [TBA(new)](#20170118)     | [TBA](#20170108)  |
 | Limit(5)-UNK        |  [31.65](#20161228)  |          [TBA](#20170104) |   [TBA(old)](#20170101), [TBA(new)](#20170117.2)         |  [TBA](#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK + 語尾分割          |            |           |            |           |
@@ -67,6 +67,10 @@ ASPEC
 - test
 
    \# tokens src: 61732   of which 239 (0.387157%) are unknown
+
+556/727(0.764787) words were back-substituted
+
+393 words are copied because of no dictionary entry
 
 20161221
 --------
@@ -248,6 +252,9 @@ Experiment of Replace(Limit(5)) for ASPEC-CJ
 - test
 
    \# tokens src: 61732   of which 820 (1.328322%) are unknown
+
+122/146(0.835616) words were back-substituted
+46 words are copied because of no dictionary entry
 
 20170113
 --------
