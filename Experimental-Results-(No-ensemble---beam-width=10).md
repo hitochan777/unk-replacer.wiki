@@ -9,8 +9,8 @@ ASPEC
 | Char2Char        |  [29.54](#20170113.2)          |           | [20170113.3](#20170113.3)           | [20170117](#20170117)           | 
 | BPE              |   [31.52](#20161224)         |   [39.55](#20161029)   |    [21.50](#20161112)   |  [30.41](#20161121)    |
 | Replace          |  [TBA](#20161227)  |   [TBA](#20161209)   |    [TBA](#20161127)   |  [TBA](#20161124)    |
-| Replace(Limit(5))          |  [TBA](#20170110)  |  [TBA](#20170110.2)         |   [TBA](#20170107)     | [TBA](#20170108)  |
-| Limit(5)-UNK        |  [31.65](#20161228)  |          [TBA](#20170104) |   [TBA](#20170101)         |  [TBA](#20170106)         |
+| Replace(Limit(5))          |  [TBA](#20170110)  |  [TBA](#20170110.2)         |   [TBA(old)](#20170107(new)), [TBA](#20170118)     | [TBA](#20170108)  |
+| Limit(5)-UNK        |  [31.65](#20161228)  |          [TBA](#20170104) |   [TBA](#20170101)         |  [TBA(old)](#20170106), [TBA(new)](#20170117.2)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK + 語尾分割          |            |           |            |           |
 | Limit(5)-UNK (10K-10K)          |  [TBA](#20170113)  |           |            |           |
@@ -259,3 +259,32 @@ vocabulary size is 10K-10K
 
 20170117
 ----------
+
+20170117.2
+----------
+
+- train
+
+   \# tokens src: 28602218   of which 186464 (0.651921%) are unknown
+
+   \# tokens tgt: 26566696   of which 500235 (1.882940%) are unknown
+
+- dev
+
+   \# tokens src: 47164   of which 428 (0.907472%) are unknown
+   \# tokens tgt: 44548   of which 654 (1.468079%) are unknown
+
+20170118
+--------
+
+-train
+
+   \# tokens src: 28792670   of which 218321 (0.758252%) are unknown
+
+   \# tokens tgt: 26609718   of which 651491 (2.448320%) are unknown
+
+-dev
+
+   \# tokens src: 47400   of which 507 (1.069620%) are unknown
+
+   \# tokens tgt: 44633   of which 877 (1.964914%) are unknown
