@@ -12,7 +12,7 @@ ASPEC
 | Replace(Limit(5))          |  [32.00](#20170110)  |  [39.79](#20170110.2)         |   [21.36](#20170107), [TBA(new)](#20170118)     | [TBA](#20170108)  |
 | Limit(5)-UNK        |  [31.65](#20161228)  |          [40.22](#20170104) |   [21.54](#20170101), [TBA(new)](#20170117.2)         |  [TBA](#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
-| Limit(5)-UNK (10K-10K)          |  [31.39](#20170113)  |           |            |           |
+| Limit(5)-UNK (10K-10K)          |  [31.39](#20170113)  |   ---    |    ---   |    ---    |
 
 ※ For Replace, only Ja⇔Zh limited word2vec search space to 10,000 most frequent words in the vocabulary. 
 
