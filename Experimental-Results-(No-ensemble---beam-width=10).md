@@ -214,6 +214,10 @@ Experiment of Limit(5)-UNK for ASPEC-EJ
 
   \# tokens tgt: 47093   of which 461 (0.978914%) are unknown
 
+- test
+
+  \# tokens src: 44994   of which 679 (1.509090%) are unknown
+
 20170107
 --------
 Experiment of Replace(Limit(5)) for ASPEC-JE
