@@ -225,7 +225,7 @@ Experiment of Replace(Limit(5)) for ASPEC-JE
 
 - test
 
-  \# tokens src: 47674   of which 0 (0.000000%) are unknown
+  \# tokens src: 47674   of which 93 (0.195075%) are unknown
 
 20170108
 --------
