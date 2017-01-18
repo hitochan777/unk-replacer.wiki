@@ -64,6 +64,10 @@ ASPEC
 20161209
 --------
 
+- test
+
+   \# tokens src: 61732   of which 239 (0.387157%) are unknown
+
 20161221
 --------
 - training
