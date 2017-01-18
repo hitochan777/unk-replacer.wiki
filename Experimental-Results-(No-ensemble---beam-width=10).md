@@ -108,6 +108,10 @@ Replace on ASPEC-JC.
 
    \# tokens src: 69250   of which 65 (0.093863%) are unknown
 
+467/585(0.798291) words were back-substituted
+
+295 words are copied because of no dictionary entry
+
 20161228
 --------
 Experiment of Limit-UNK
@@ -232,6 +236,10 @@ Experiment of Replace(Limit(5)) for ASPEC-JC
 - test
 
   \# tokens src: 69250   of which 363 (0.524188%) are unknown
+
+142/287(0.494774) words were back-substituted
+
+17 words are copied because of no dictionary entry
 
 20170110.2
 --------
