@@ -9,8 +9,8 @@ ASPEC
 | Char2Char        |  [29.54](#20170113.2)          |           | [20170113.3](#20170113.3)           | [20170117](#20170117)           | 
 | BPE              |   [31.52](#20161224)         |   [39.55](#20161029)   |    [21.50](#20161112)   |  [30.41](#20161121)    |
 | Replace          |  [31.25](#20161227)  |   [39.14](#20161209)   |    [21.80](#20161127)   |  [29.42](#20161124)    |
-| Replace(Limit(5))          |  [32.00](#20170110)  |  [39.79](#20170110.2)         |   [21.47](#20170107), [TBA(new)](#20170118)     | [29.99(old)](#20170108),[TBA(new)]  |
-| Limit(5)-UNK        |  [31.65](#20161228)  |          [40.22](#20170104) |   [21.54](#20170101), [TBA(new)](#20170117.2)         |  [30.40(old)](#20170106), [TBA(new)]         |
+| Replace(Limit(5))          |  [32.00](#20170110)  |  [39.79](#20170110.2)         |   [21.47*](#20170107), [TBA(new)](#20170118)     | [29.99*](#20170108),[TBA(new)]  |
+| Limit(5)-UNK        |  [31.65](#20161228)  |          [40.22](#20170104) |   [21.54*](#20170101), [TBA(new)](#20170117.2)         |  [30.40*](#20170106), [TBA(new)]         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK (10K-10K)          |  [31.39](#20170113)  |   ---    |    ---   |    ---    |
 
@@ -18,7 +18,7 @@ ASPEC
 
 ※ The dictionaries used for Replace are the ones obtained from aligning both training and dev data for NMT. For Limit(5)-UNK, Chu-san's large dictionaries were used.
 
-※ Replace only takes f2e dictionary into account whereas Limit(5)-UNK takes both directions into account. This needs to be consistent.
+* Small word2vec model for Japanese was used 
 
 20161026.2
 --------
