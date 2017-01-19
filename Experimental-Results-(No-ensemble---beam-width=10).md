@@ -355,6 +355,8 @@ vocabulary size is 10K-10K
 
 20170117
 ----------
+c2c on ASPEC-EJ
+
 
 20170117.2
 ----------
