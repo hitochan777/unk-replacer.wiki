@@ -58,7 +58,7 @@ ASPEC
 --------
 - test
 
-   \# tokens src: 45002   of which 185 (0.411093%) are unknown
+   \# tokens src: 45002   of which 1 (0.002222%) are unknown
 
 20161127
 --------
