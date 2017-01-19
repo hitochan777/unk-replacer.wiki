@@ -394,9 +394,33 @@ c2c on ASPEC-EJ
 --------
 Limit(5)-UNK on ASPEC-EJ
 
+- train
+
+  \# tokens src: 26580737   of which 462681 (1.740663%) are unknown
+
+  \# tokens tgt: 28548693   of which 189053 (0.662212%) are unknown
+
+- dev
+
+  \# tokens src: 44573   of which 605 (1.357324%) are unknown
+
+  \# tokens tgt: 47093   of which 435 (0.923704%) are unknown
+
 20170119.2
 ----------
 Replace(Limit(5)) on ASPEC-EJ
+
+- train
+
+   \# tokens src: 26609718   of which 638618 (2.399943%) are unknown
+
+   \# tokens tgt: 28792669   of which 221700 (0.769988%) are unknown
+
+- dev
+
+   \# tokens src: 44633   of which 864 (1.935787%) are unknown
+
+   \# tokens tgt: 47400   of which 516 (1.088608%) are unknown
 
 20170119.3
 ----------
