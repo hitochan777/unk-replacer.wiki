@@ -9,7 +9,7 @@ ASPEC
 | Char2Char        |  [29.54](#20170113.2)          | [20170119.3](#20170119.3)  | [20170113.3](#20170113.3)           | [20170117](#20170117)           | 
 | BPE              |   [31.52](#20161224)         |   [39.55](#20161029)   |    [21.50](#20161112)   |  [30.41](#20161121)    |
 | Replace          |  [31.30](#20161227)  |   [39.14](#20161209)   |    [21.80](#20161127)   |  [29.42](#20161124)    |
-| Replace(Limit(5))          |  [32.00](#20170110)  |  [39.79](#20170110.2)         |   [21.47*](#20170107), [20170118**](#20170118)     | [29.99*](#20170108),[20170119.2**](#20170119.2)  |
+| Replace(Limit(5))          |  [32.03](#20170110)  |  [39.79](#20170110.2)         |   [21.47*](#20170107), [20170118**](#20170118)     | [29.99*](#20170108),[20170119.2**](#20170119.2)  |
 | Limit(5)-UNK        |  [31.65](#20161228)  |          [40.22](#20170104) |   [21.54*](#20170101), [20170117.2**](#20170117.2)         |  [30.40*](#20170106), [20170119**](#20170119)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK (10K-10K)          |  [31.39](#20170113)  |   ---    |    ---   |    ---    |
@@ -148,9 +148,9 @@ Experiment of Limit-UNK
 
   \# tokens src: 69250   of which 377 (0.544404%) are unknown (mem_min_freq=3)
 
-186/225(0.826667) words were back-substituted
+209/225(0.928889) words were back-substituted
 
-25 words are copied because of no dictionary entry
+30 words are copied because of no dictionary entry
 
 20170101
 --------
@@ -294,9 +294,9 @@ Experiment of Replace(Limit(5)) for ASPEC-JC
 
   \# tokens src: 69250   of which 143 (0.206498%) are unknown
 
-385/507(0.759369) words were back-substituted
+444/507(0.875740) words were back-substituted
 
-58 words are copied because of no dictionary entry
+64 words are copied because of no dictionary entry
 
 20170110.2
 --------
@@ -343,9 +343,9 @@ vocabulary size is 10K-10K
 
   \# tokens src: 69011   of which 1614 (2.338758%) are unknown
 
-1312/1424(0.921348) words were back-substituted
+1366/1424(0.959270) words were back-substituted
 
-57 words are copied because of no dictionary entry
+76 words are copied because of no dictionary entry
 
 20170113.2
 ----------
