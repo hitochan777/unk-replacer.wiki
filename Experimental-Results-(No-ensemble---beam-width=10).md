@@ -430,6 +430,8 @@ c2c on ASPEC-CJ
 
 20170120
 --------
+Experiment of Nothing for ASPEC-JC
+vocabulary size is 10K-10K
 
 - train
 
