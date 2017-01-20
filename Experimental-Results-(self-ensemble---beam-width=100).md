@@ -4,15 +4,15 @@ ASPEC
 
 | Method           |   Ja->Zh   |  Zh->Ja   |   Ja->En   |   En->Ja  |
 |------------------|:----------:|:---------:|:----------:|:---------:|
-| Nothing          |   [34.44](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161221)    |   [42.57](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161026.2)   |    [22.85](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161110)   |  [*32.64](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161118)    |
+| Nothing          |   [34.44](#20161221)    |   [42.57](#20161026.2)   |    [22.85](#20161110)   |  [*32.64](#20161118)    |
 | [Jean+ 2015]     |   35.34  | 43.43  |  23.58  | *33.19 | 
-| BPE              |   [34.82](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161224)         |   [43.93](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161029)   |    [23.56](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161112)   |  [*34.16](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161121)    |
-| Replace          |  [34.76](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161227)  |   [43.08](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161209)   |    [23.94](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161127)   |  [32.81](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161124)    |
-| Replace(Limit(5))          |  [*35.11](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110)  |  [*43.16](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170110.2)         |   [23.75](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170107)     | [*32.98](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170108)  |
-| Limit(5)-UNK        |  [35.07](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20161228)  |          [43.30](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170104) |   [23.42](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170101)         |  [*33.19](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170106)         |
+| BPE              |   [34.82](#20161224)         |   [43.93](#20161029)   |    [23.56](#20161112)   |  [*34.16](#20161121)    |
+| Replace          |  [34.76](#20161227)  |   [43.08](#20161209)   |    [23.94](#20161127)   |  [32.81](#20161124)    |
+| Replace(Limit(5))          |  [*35.11](#20170110)  |  [*43.16](#20170110.2)         |   [23.75](#20170107)     | [*32.98](#20170108)  |
+| Limit(5)-UNK        |  [35.07](#20161228)  |          [43.30](#20170104) |   [23.42](#20170101)         |  [*33.19](#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK + 語尾分割          |            |           |            |           |
-| Limit(5)-UNK (10K-10K)          |  [*33.84](https://github.com/hitochan777/replacer/wiki/Experimental-Results#20170113)  |           |            |           |
+| Limit(5)-UNK (10K-10K)          |  [*33.84](#20170113)  |           |            |           |
 
 ※ For Replace, only Ja⇔Zh limited word2vec search space to 10,000 most frequent words in the vocabulary. 
 
