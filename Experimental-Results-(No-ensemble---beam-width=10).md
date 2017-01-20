@@ -174,9 +174,9 @@ Experiment of Limit(5)-UNK for ASPEC-JE
 
 - Before
 
-153/215(0.711628) words were back-substituted
+190/215(0.883721) words were back-substituted
 
-10 words are copied because of no dictionary entry
+13 words are copied because of no dictionary entry
 
 20170104
 --------
