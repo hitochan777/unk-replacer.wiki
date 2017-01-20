@@ -427,3 +427,24 @@ Replace(Limit(5)) on ASPEC-EJ
 ----------
 
 c2c on ASPEC-CJ
+
+20170120
+--------
+
+- train
+
+  \# tokens src: 22014405   of which 929524 (4.222344%) are unknown
+
+  \# tokens tgt: 19298591   of which 992949 (5.145189%) are unknown
+
+- dev
+
+  \# tokens src: 69250   of which 3024 (4.366787%) are unknown
+
+  \# tokens tgt: 61732   of which 3054 (4.947191%) are unknown
+
+- test
+
+  \# tokens src: 69234   of which 2958 (4.272467%) are unknown
+
+  \# tokens tgt: 62440   of which 3148 (5.041640%) are unknown
