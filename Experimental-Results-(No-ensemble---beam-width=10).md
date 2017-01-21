@@ -376,6 +376,10 @@ c2c on ASPEC-EJ
 
    \# tokens tgt: 44548   of which 654 (1.468079%) are unknown
 
+- test
+
+   \# tokens src: 47666   of which 405 (0.849662%) are unknown
+
 20170118
 --------
 
