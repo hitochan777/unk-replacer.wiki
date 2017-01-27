@@ -146,9 +146,9 @@ Experiment of Limit(5)-UNK for ASPEC-CJ
 
   \# tokens tgt: 69110   of which 492 (0.711909%) are unknown
 
-204/230(0.886957) words were back-substituted
+221/235(0.940426) words were back-substituted
 
-8 words are copied because of no dictionary entry
+48 words are copied because of no dictionary entry
 
 20170106
 --------
