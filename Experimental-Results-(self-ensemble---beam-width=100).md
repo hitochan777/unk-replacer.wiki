@@ -38,10 +38,6 @@ ASPEC
 20161124
 --------
 
-188/215(0.874419) words were back-substituted
-
-15 words are copied because of no dictionary entry
-
 20161127
 --------
 
@@ -129,9 +125,9 @@ Experiment of Limit(5)-UNK for ASPEC-JE
 
   \# tokens tgt: 44549   of which 669 (1.501717%) are unknown
 
-162/221(0.733032) words were back-substituted
+188/215(0.874419) words were back-substituted
 
-11 words are copied because of no dictionary entry
+15 words are copied because of no dictionary entry
 
 20170104
 --------
