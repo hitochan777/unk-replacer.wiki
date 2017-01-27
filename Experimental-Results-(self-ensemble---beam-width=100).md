@@ -48,8 +48,10 @@ This statistics is somewhat inaccurate because it does not take into account the
 
 20161209
 --------
-627/727(0.862448) words were back-substituted 
-187 words are copied because of no dictionary entry
+
+653/727(0.898212) words were back-substituted 
+
+102 words are copied because of no dictionary entry
 
 20161221
 --------
