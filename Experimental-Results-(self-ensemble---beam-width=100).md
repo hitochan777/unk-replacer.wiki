@@ -12,7 +12,6 @@ ASPEC
 | Limit(5)-UNK        |  [TBA](#20161228)  |          [TBA](#20170104) |   [TBA*](#20170101)         |  [TBA*](#20170106)         |
 | Limit(5)-UNK + Number          |            |           |            |           |
 | Limit(5)-UNK + 語尾分割          |            |           |            |           |
-| Limit(5)-UNK (10K-10K)          |  [TBA](#20170113)  |           |            |           |
 
 ※ For Replace, only Ja⇔Zh limited word2vec search space to 10,000 most frequent words in the vocabulary. 
 
