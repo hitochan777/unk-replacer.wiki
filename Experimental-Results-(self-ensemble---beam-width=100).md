@@ -278,12 +278,3 @@ vocabulary size is 10K-10K
 1312/1392(0.942529) words were back-substituted
 
 59 words are copied because of no dictionary entry
-
-20170113.2
-----------
-
-20170113.3
-----------
-
-20170117
-----------
