@@ -38,6 +38,10 @@ ASPEC
 20161124
 --------
 
+188/215(0.874419) words were back-substituted
+
+15 words are copied because of no dictionary entry
+
 20161127
 --------
 
