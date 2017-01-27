@@ -79,9 +79,9 @@ This statistics is somewhat inaccurate because it does not take into account the
 --------
 Replace on ASPEC-JC.
 
-485/585(0.829060) words were back-substituted
+516/585(0.882051) words were back-substituted
 
-162 words are copied because of no dictionary entry
+99 words are copied because of no dictionary entry
 
 20161228
 --------
