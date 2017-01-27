@@ -246,8 +246,9 @@ Experiment of Replace(Limit(5)) for ASPEC-CJ
 
   \# tokens tgt: 69234   of which 574 (0.829072%) are unknown
 
-119/142(0.838028) words were back-substituted
-7 words are copied because of no dictionary entry
+233/252(0.924603) words were back-substituted
+
+48 words are copied because of no dictionary entry
 
 20170113
 --------
