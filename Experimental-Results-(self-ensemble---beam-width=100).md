@@ -40,11 +40,10 @@ ASPEC
 
 20161127
 --------
-- 266/648(0.410494) words were back-substituted
-- 72 words are copied because of no dictionary entry
 
-Attention is not good??
-This statistics is somewhat inaccurate because it does not take into account the replaced words which are translated to UNK symbols. 
+547/651(0.840246) words were back-substituted
+
+109 words are copied because of no dictionary entry
 
 20161209
 --------
@@ -186,9 +185,9 @@ Experiment of Replace(Limit(5)) for ASPEC-JE
 
   \# tokens tgt: 44633   of which 888 (1.989559%) are unknown
 
-126/182(0.692308) words were back-substituted
+455/560(0.812500) words were back-substituted
 
-7 words are copied because of no dictionary entry
+45 words are copied because of no dictionary entry
 
 20170108
 --------
