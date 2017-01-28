@@ -61,3 +61,21 @@
 196/228(0.859649) words were back-substituted
 
 16 words are copied because of no dictionary entry
+
+# 20161124
+
+975/1141(0.854514) words were back-substituted
+
+249 words are copied because of no dictionary entry
+
+# 20170119.2
+
+854/1006(0.848907) words were back-substituted
+
+152 words are copied because of no dictionary entry
+
+# 20170119
+
+396/434(0.912442) words were back-substituted
+
+38 words are copied because of no dictionary entry
