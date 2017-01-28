@@ -6,3 +6,23 @@
 | Replace          |  [TBA](#20161227)  |   [TBA](#20161209)   |    [TBA](#20161127)   |  [TBA](#20161124)    |
 | Replace(Limit(5))          |  [TBA](#20170110)  |  [TBA](#20170110.2)         |   [TBA](#20170107), [TBA](#20170118)     | [TBA](#20170108),[TBA](#20170119.2)  |
 | Limit(5)-UNK        |  [TBA](#20161228)  |          [TBA](#20170104) |   [TBA](#20170101), [TBA](#20170117.2)         |  [TBA](#20170106), [TBA](#20170119)         |
+
+
+# 20161227
+
+511/585(0.873504) words were back-substituted
+
+96 words are copied because of no dictionary entry
+
+# 20170110
+
+444/507(0.875740) words were back-substituted
+
+64 words are copied because of no dictionary entry
+
+# 20161228
+
+209/225(0.928889) words were back-substituted
+
+29 words are copied because of no dictionary entry
+
