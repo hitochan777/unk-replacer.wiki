@@ -477,5 +477,17 @@ vocabulary size is 10K-10K
 # 20170128
 Limit(5)-UNK + Number on ASPEC-JE
 
+- train
+
+   \# tokens src: 29022875   of which 165754 (0.571115%) are unknown
+
+   \# tokens tgt: 27549041   of which 408175 (1.481631%) are unknown
+
+- dev
+
+   \# tokens src: 47746   of which 397 (0.831483%) are unknown
+
+   \# tokens tgt: 45481   of which 567 (1.246674%) are unknown
+
 #20170128.2
 Limit(5)-UNK on ASPEC-JE with 1K voc size
