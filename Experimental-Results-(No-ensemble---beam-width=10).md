@@ -491,3 +491,15 @@ Limit(5)-UNK + Number on ASPEC-JE
 
 #20170128.2
 Limit(5)-UNK on ASPEC-JE with 1K voc size
+
+- train
+
+   \# tokens src: 27736676   of which 4574171 (16.491417%) are unknown
+
+   \# tokens tgt: 26252390   of which 5321179 (20.269313%) are unknown
+
+- dev
+
+   \# tokens src: 45970   of which 8136 (17.698499%) are unknown
+
+   \# tokens tgt: 44089   of which 8096 (18.362857%) are unknown
