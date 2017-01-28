@@ -54,6 +54,8 @@ Replace used `/loquat/otsuki/model/NMT/ASPEC-JE/word2vec.model.ja` trained by `/
 
 memory statistics on 20170117.2 (Limit(5)-UNK on ASPEC-JE)
 
+
+- length == 1
 |freq|# of types|>=freq/total|
 |----|----------|------------|
 |1   |280271    |100|
@@ -68,6 +70,8 @@ memory statistics on 20170117.2 (Limit(5)-UNK on ASPEC-JE)
 |10  |25        |0.00|
 |11  |1         |0.00|
 
+
+- length > 1
 
 |freq|# of types|>=freq/total|
 |----|----------|------------|
