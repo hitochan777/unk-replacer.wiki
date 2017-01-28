@@ -32,3 +32,17 @@
 
 97 words are copied because of no dictionary entry
 
+# 20170110.2
+
+225/252(0.892857) words were back-substituted
+
+47 words are copied because of no dictionary entry
+
+# 20170104
+
+220/235(0.936170) words were back-substituted
+
+11 words are copied because of no dictionary entry
+
+# 20161127
+
