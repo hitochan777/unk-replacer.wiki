@@ -52,4 +52,12 @@
 
 # 20170118
 
+494/597(0.827471) words were back-substituted
+
+72 words are copied because of no dictionary entry
+
 # 20170117.2
+
+196/228(0.859649) words were back-substituted
+
+16 words are copied because of no dictionary entry
