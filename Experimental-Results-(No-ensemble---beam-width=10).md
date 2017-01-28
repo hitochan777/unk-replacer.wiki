@@ -14,8 +14,8 @@ ASPEC
 | Limit(5)-UNK + Number          |            |           |            |           |
 | [Jean+ 2015] \(10K-10K)          |  [31.55](#20170120)  |   ---    |    ---   |    ---    |
 | Limit(5)-UNK \(10K-10K)          |  [31.39](#20170113)  |   ---    |    ---   |    ---    |
-| [Jean+ 2015] \(1K-1K)          |  [TBA](unknown)  |   ---    |    ---   |    ---    |
-| Limit(5)-UNK (1K-1K)          |  [TBA](#20170128.2)  |   ---    |    ---   |    ---    |
+| [Jean+ 2015] \(1K-1K)          |  ---- |   ---    |    [TBA](unknown)    |    ---    |
+| Limit(5)-UNK (1K-1K)          |  ----  |   ---    |    [TBA](#20170128.2)   |    ---    |
 
 ※ For Replace, only Ja⇔Zh limited word2vec search space to 10,000 most frequent words in the vocabulary. 
 
@@ -478,4 +478,4 @@ vocabulary size is 10K-10K
 Limit(5)-UNK + Number on ASPEC-JE
 
 #20170128.2
-Limit(5)-UNK on ASPEC-JC with 1K voc size
+Limit(5)-UNK on ASPEC-JE with 1K voc size
