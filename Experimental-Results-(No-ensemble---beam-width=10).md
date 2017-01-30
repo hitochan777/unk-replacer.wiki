@@ -21,8 +21,6 @@ ASPEC
 
 ※ The dictionaries used for Replace are the ones obtained from aligning both training and dev data for NMT. For Limit(5)-UNK, Chu-san's large dictionaries were used.
 
-* Small word2vec model for Japanese was used 
-
 20161026.2
 --------
 - test
