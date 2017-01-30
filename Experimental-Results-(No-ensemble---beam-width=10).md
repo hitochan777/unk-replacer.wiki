@@ -474,7 +474,9 @@ vocabulary size is 10K-10K
 
   \# tokens tgt: 62440   of which 3148 (5.041640%) are unknown
 
-# 20170128
+20170128
+--------
+
 Limit(5)-UNK + Number on ASPEC-JE
 
 - train
@@ -489,7 +491,9 @@ Limit(5)-UNK + Number on ASPEC-JE
 
    \# tokens tgt: 45481   of which 567 (1.246674%) are unknown
 
-#20170128.2
+20170128.2
+----------
+
 Limit(5)-UNK on ASPEC-JE with 1K voc size
 
 - train
@@ -503,3 +507,23 @@ Limit(5)-UNK on ASPEC-JE with 1K voc size
    \# tokens src: 45970   of which 8136 (17.698499%) are unknown
 
    \# tokens tgt: 44089   of which 8096 (18.362857%) are unknown
+
+20170129
+--------
+
+- train
+
+   \# tokens src: 28792670   of which 6615894 (22.977702%) are unknown
+   \# tokens tgt: 26609718   of which 7681950 (28.868964%) are unknown
+
+- dev
+
+   \# tokens src: 47674   of which 12305 (25.810714%) are unknown
+   
+   \# tokens tgt: 45002   of which 12428 (27.616550%) are unknown
+
+- test
+
+   \# tokens src: 47400   of which 11942 (25.194093%) are unknown
+
+   \# tokens tgt: 44633   of which 12062 (27.024847%) are unknown
