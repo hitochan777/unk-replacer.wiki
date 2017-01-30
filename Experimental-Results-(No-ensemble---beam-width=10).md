@@ -491,6 +491,10 @@ Limit(5)-UNK + Number on ASPEC-JE
 
    \# tokens tgt: 45481   of which 567 (1.246674%) are unknown
 
+- test
+  
+   \# tokens src: 48124   of which 381 (0.791705%) are unknown
+
 20170128.2
 ----------
 
