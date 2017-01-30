@@ -64,6 +64,7 @@ ASPEC
 20161209
 --------
 
+#tokens src: 61732   of which 416 (0.673881%) are unknown
 
 20161221
 --------
@@ -85,10 +86,14 @@ BPE on ASPEC-JC
 --------
 Replace on ASPEC-JC.
 
+\#tokens src: 69250   of which 211 (0.304693%) are unknown
 
 20161228
 --------
 Experiment of Limit-UNK
+
+\#tokens src: 69240   of which 377 (0.544483%) are unknown
+
 
 20170101
 --------
@@ -117,6 +122,7 @@ Experiment of Replace(Limit(5)) for ASPEC-EJ
 --------
 Experiment of Replace(Limit(5)) for ASPEC-JC
 
+\#tokens src: 69250   of which 199 (0.287365%) are unknown
 
 20170110.2
 --------
