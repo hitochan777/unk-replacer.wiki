@@ -7,75 +7,169 @@
 | Replace(Limit(5))          |  [32.24](#20170110)  |  [39.76](#20170110.2)         |   [22.20](#20170118)     | [30.72](#20170119.2)  |
 | Limit(5)-UNK        |  [32.02](#20161228)  |          [40.32](#20170104) |   [22.35](#20170117.2)         |  [31.27](#20170119)         |
 
+20161026.2
+--------
+- test
+   \# tokens src: 61732   of which 966 (1.564829%) are unknown
 
-# 20161227
+20161029
+--------
+- test
 
-511/585(0.873504) words were back-substituted
+   \# tokens src: 63626   of which 2 (0.003143%) are unknown
 
-96 words are copied because of no dictionary entry
+20161110
+--------
+- test
 
-# 20170110
+   \# tokens src: 47674   of which 651 (1.365524%) are unknown
 
-444/507(0.875740) words were back-substituted
+20161112
+--------
+- test
 
-64 words are copied because of no dictionary entry
+   \# tokens src: 48897   of which 2 (0.004090%) are unknown
 
-# 20161228
+20161118
+--------
+- test
 
-209/225(0.928889) words were back-substituted
+  \# tokens src: 45002   of which 1142 (2.537665%) are unknown 
+20161121
+--------
+- test
 
-29 words are copied because of no dictionary entry
+   \# tokens src: 47129   of which 1 (0.002122%) are unknown
 
-# 20161209
+20161124
+--------
 
-638/727(0.877579) words were back-substituted 
+20161127
+--------
 
-97 words are copied because of no dictionary entry
+20161209
+--------
 
-# 20170110.2
 
-225/252(0.892857) words were back-substituted
+20161221
+--------
+- test
+ 
+ \# tokens src: 69234   of which 647 (0.934512%) are unknown
 
-47 words are copied because of no dictionary entry
+ \# tokens tgt: 62440   of which 1060 (1.697630%) are unknown
 
-# 20170104
+20161224
+--------
+BPE on ASPEC-JC
 
-220/235(0.936170) words were back-substituted
+- test
 
-11 words are copied because of no dictionary entry
+ \# tokens src: 70840   of which 1 (0.001412%) are unknown
 
-# 20161127
+20161227
+--------
+Replace on ASPEC-JC.
 
-544/651(0.835637) words were back-substituted
 
-106 words are copied because of no dictionary entry
+20161228
+--------
+Experiment of Limit-UNK
 
-# 20170118
+20170101
+--------
+Experiment of Limit(5)-UNK for ASPEC-JE
 
-494/597(0.827471) words were back-substituted
 
-72 words are copied because of no dictionary entry
+20170104
+--------
+Experiment of Limit(5)-UNK for ASPEC-CJ
 
-# 20170117.2
 
-196/228(0.859649) words were back-substituted
+20170106
+--------
+Experiment of Limit(5)-UNK for ASPEC-EJ
 
-16 words are copied because of no dictionary entry
 
-# 20161124
+20170107
+--------
+Experiment of Replace(Limit(5)) for ASPEC-JE
 
-975/1141(0.854514) words were back-substituted
+20170108
+--------
+Experiment of Replace(Limit(5)) for ASPEC-EJ
 
-249 words are copied because of no dictionary entry
+20170110
+--------
+Experiment of Replace(Limit(5)) for ASPEC-JC
 
-# 20170119.2
 
-854/1006(0.848907) words were back-substituted
+20170110.2
+--------
+Experiment of Replace(Limit(5)) for ASPEC-CJ
 
-152 words are copied because of no dictionary entry
 
-# 20170119
+20170113
+--------
 
-396/434(0.912442) words were back-substituted
+Experiment of Multi(5) for ASPEC-JC
+vocabulary size is 10K-10K
 
-38 words are copied because of no dictionary entry
+20170113.2
+----------
+c2c on ASPEC-JC
+
+20170113.3
+----------
+c2c on ASPEC-JE
+
+20170117
+----------
+c2c on ASPEC-EJ
+
+
+20170117.2
+----------
+
+
+20170118
+--------
+
+20170119
+--------
+Limit(5)-UNK on ASPEC-EJ
+
+20170119.2
+----------
+Replace(Limit(5)) on ASPEC-EJ
+
+20170119.3
+----------
+
+c2c on ASPEC-CJ
+
+20170120
+--------
+Experiment of Nothing for ASPEC-JC
+vocabulary size is 10K-10K
+
+20170128
+--------
+
+Limit(5)-UNK + Number on ASPEC-JE
+
+
+20170128.2
+----------
+
+Limit(5)-UNK on ASPEC-JE with 1K voc size
+
+
+20170129
+--------
+
+- test
+
+   \# tokens src: 47400   of which 11942 (25.194093%) are unknown
+
+   \# tokens tgt: 44633   of which 12062 (27.024847%) are unknown
