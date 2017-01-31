@@ -116,6 +116,11 @@ Experiment of Limit(5)-UNK for ASPEC-JE
 --------
 Experiment of Limit(5)-UNK for ASPEC-CJ
 
+\# tokens src: 61717   of which 664 (1.075879%) are unknown
+
+279/302(0.923841) words were back-substituted
+
+33 words are copied because of no dictionary entry
 
 20170106
 --------
@@ -143,6 +148,12 @@ Experiment of Replace(Limit(5)) for ASPEC-JC
 20170110.2
 --------
 Experiment of Replace(Limit(5)) for ASPEC-CJ
+
+\# tokens src: 61732   of which 545 (0.882848%) are unknown
+
+357/421(0.847981) words were back-substituted
+
+30 words are copied because of no dictionary entry
 
 
 20170113
