@@ -99,6 +99,9 @@ Experiment of Limit-UNK
 
 \#tokens src: 69240   of which 377 (0.544483%) are unknown
 
+253/273(0.926740) words were back-substituted
+
+57 words are copied because of no dictionary entry
 
 20170101
 --------
