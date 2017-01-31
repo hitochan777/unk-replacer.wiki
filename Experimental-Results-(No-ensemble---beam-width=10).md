@@ -59,6 +59,12 @@ ASPEC
 20161124
 --------
 
+\# tokens src: 45002   of which 368 (0.817741%) are unknown
+
+586/774(0.757106) words were back-substituted
+
+57 words are copied because of no dictionary entry
+
 20161127
 --------
 
@@ -152,6 +158,12 @@ Experiment of Replace(Limit(5)) for ASPEC-JE
 20170108
 --------
 Experiment of Replace(Limit(5)) for ASPEC-EJ
+
+\# tokens src: 45002   of which 363 (0.806631%) are unknown
+
+599/775(0.772903) words were back-substituted
+
+59 words are copied because of no dictionary entry
 
 20170110
 --------
