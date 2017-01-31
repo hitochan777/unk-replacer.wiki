@@ -9,8 +9,8 @@ ASPEC
 | Char2Char        |  [29.54](#20170113.2)          | [33.79](#20170119.3)  | [20.63](#20170113.3)           | [28.02](#20170117)           | 
 | BPE              |   [31.52](#20161224)         |   [39.55](#20161029)   |    [21.50](#20161112)   |  [30.41](#20161121)    |
 | Replace          |  [31.39](#20161227)  |   [39.29](#20161209)   |  [21.72](#20161127) |  [29.21](#20161124)    |
-| Replace(Limit(5)) |  [32.06](#20170110)  |  [39.81](#20170110.2) | [21.52*](#20170107), [21.71**](#20170118)  | [29.86*](#20170108),[TBA**](#20170119.2)  |
-| Limit(5)-UNK        |  [31.66](#20161228)  |          [40.20](#20170104) |   [21.69*](#20170101), [21.74**](#20170117.2)         |  [TBA*](#20170106), [TBA**](#20170119)         |
+| Replace(Limit(5)) |  [32.06](#20170110)  |  [39.81](#20170110.2) | [21.52*](#20170107), [21.71**](#20170118)  | [29.86*](#20170108),[30.03**](#20170119.2)  |
+| Limit(5)-UNK        |  [31.66](#20161228)  |          [40.20](#20170104) |   [21.69*](#20170101), [21.74**](#20170117.2)         |  [30.40*](#20170106), [30.94**](#20170119)         |
 | Limit(5)-UNK + Number          |            |           |  [TBA](#20170128)  |           |
 | [Jean+ 2015] \(10K-10K)          |  [TBA](#20170120)  |   ---    |    ---   |    ---    |
 | Limit(5)-UNK \(10K-10K)          |  [TBA](#20170113)  |   ---    |    ---   |    ---    |
@@ -144,6 +144,11 @@ Experiment of Limit(5)-UNK for ASPEC-CJ
 --------
 Experiment of Limit(5)-UNK for ASPEC-EJ
 
+\# tokens src: 44994   of which 609 (1.353514%) are unknown
+
+452/527(0.857685) words were back-substituted
+
+54 words are copied because of no dictionary entry
 
 20170107
 --------
@@ -227,9 +232,21 @@ c2c on ASPEC-EJ
 --------
 Limit(5)-UNK on ASPEC-EJ
 
+\# tokens src: 44995   of which 584 (1.297922%) are unknown
+
+491/553(0.887884) words were back-substituted
+
+63 words are copied because of no dictionary entry
+
 20170119.2
 ----------
 Replace(Limit(5)) on ASPEC-EJ
+
+\# tokens src: 45002   of which 363 (0.806631%) are unknown
+
+597/775(0.770323) words were back-substituted
+
+58 words are copied because of no dictionary entry
 
 20170119.3
 ----------
