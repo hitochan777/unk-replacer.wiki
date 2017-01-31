@@ -62,7 +62,7 @@ ASPEC
 20161127
 --------
 
-#tokens src: 47674   of which 153 (0.320930%) are unknown
+\# tokens src: 47674   of which 153 (0.320930%) are unknown
 
 411/498(0.825301) words were back-substitute
 
