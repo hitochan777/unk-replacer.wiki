@@ -62,6 +62,8 @@ ASPEC
 20161127
 --------
 
+#tokens src: 47674   of which 153 (0.320930%) are unknown
+
 20161209
 --------
 
