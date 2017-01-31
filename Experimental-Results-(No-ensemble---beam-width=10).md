@@ -215,9 +215,9 @@ c2c on ASPEC-EJ
 
 \# tokens src: 47666   of which 330 (0.692317%) are unknown
 
-256/301(0.850498) words were back-substituted
+276/323(0.854489) words were back-substituted
 
-21 words are copied because of no dictionary entry
+32 words are copied because of no dictionary entry
 
 20170118
 --------
@@ -226,7 +226,7 @@ c2c on ASPEC-EJ
 
 417/502(0.830677) words were back-substituted 
 
-417/502(0.830677) words were back-substituted 
+34 words are copied because of no dictionary entry
 
 20170119
 --------
