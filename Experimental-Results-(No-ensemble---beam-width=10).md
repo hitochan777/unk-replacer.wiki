@@ -137,7 +137,7 @@ Experiment of Limit(5)-UNK for ASPEC-EJ
 --------
 Experiment of Replace(Limit(5)) for ASPEC-JE
 
-#tokens src: 47674   of which 187 (0.392247%) are unknown
+\# tokens src: 47674   of which 187 (0.392247%) are unknown
 
 374/466(0.802575) words were back-substituted
 
