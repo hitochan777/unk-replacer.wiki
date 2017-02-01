@@ -263,6 +263,8 @@ vocabulary size is 10K-10K
 
 Limit(5)-UNK + Number on ASPEC-JE
 
+tokens src: 48124   of which 297 (0.617156%) are unknown
+
 
 20170128.2
 ----------
