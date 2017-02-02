@@ -388,6 +388,21 @@ Limit(5)-UNK on ASPEC-JE with 1K voc size
    \# tokens tgt: 44633   of which 12062 (27.024847%) are unknown
 
 
+20170131
+--------
+
+- train
+
+   tokens src: 30891256   of which 161370 (0.522381%) are unknown
+
+   tokens tgt: 26569658   of which 494672 (1.861793%) are unknown
+
+- dev
+
+   tokens src: 51156   of which 355 (0.693956%) are unknown
+
+   tokens tgt: 44565   of which 659 (1.478739%) are unknown
+
 20170131.2
 ----------
 
