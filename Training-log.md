@@ -419,3 +419,18 @@ tokens tgt: 28984819   of which 168655 (0.581874%) are unknown
 tokens src: 45498   of which 533 (1.171480%) are unknown
 
 tokens tgt: 47683   of which 398 (0.834679%) are unknown
+
+
+# 20170205
+
+- train
+
+tokens src: 31093625   of which 218670 (0.703263%) are unknown
+
+tokens tgt: 26609718   of which 723646 (2.719480%) are unknown
+
+- dev
+
+tokens src: 51410   of which 525 (1.021202%) are unknown
+
+tokens tgt: 44633   of which 1068 (2.392848%) are unknown
