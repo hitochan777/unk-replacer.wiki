@@ -434,3 +434,45 @@ tokens tgt: 26609718   of which 723646 (2.719480%) are unknown
 tokens src: 51410   of which 525 (1.021202%) are unknown
 
 tokens tgt: 44633   of which 1068 (2.392848%) are unknown
+
+# 20170225.2
+
+ASPEC-JE Nothing on all data
+
+INFO:rnns:make_data:#tokens src: 59629016   of which 529793 (0.888482%) are unknown
+INFO:rnns:make_data:#tokens tgt: 54345423   of which 1387824 (2.553709%) are unknown
+INFO:rnns:make_data:loading test data from /loquat/otsuki/data/NMT/ASPEC-JE/test.ja and /loquat/otsuki/data/NMT/ASPEC-JE/test.en
+INFO:rnns:make_data:start indexing
+INFO:rnns:make_data:1812 sentences loaded
+INFO:rnns:make_data:size dic src: 50001
+INFO:rnns:make_data:size dic tgt: 50001
+INFO:rnns:make_data:#tokens src: 47674   of which 488 (1.023619%) are unknown
+INFO:rnns:make_data:#tokens tgt: 45002   of which 945 (2.099907%) are unknown
+INFO:rnns:make_data:loading dev data from /loquat/otsuki/data/NMT/ASPEC-JE/dev.ja and /loquat/otsuki/data/NMT/ASPEC-JE/dev.en
+INFO:rnns:make_data:start indexing
+INFO:rnns:make_data:1783 sentences loaded
+INFO:rnns:make_data:size dic src: 50001
+INFO:rnns:make_data:size dic tgt: 50001
+INFO:rnns:make_data:#tokens src: 47400   of which 475 (1.002110%) are unknown
+INFO:rnns:make_data:#tokens tgt: 44633   of which 907 (2.032129%) are unknown
+
+# 20170226
+
+ASPEC-EJ Nothing on all data
+
+INFO:rnns:make_data:#tokens src: 54345423   of which 1387824 (2.553709%) are unknown
+INFO:rnns:make_data:#tokens tgt: 59629016   of which 529793 (0.888482%) are unknown
+INFO:rnns:make_data:loading test data from /loquat/otsuki/data/NMT/ASPEC-EJ/test.en and /loquat/otsuki/data/NMT/ASPEC-EJ/test.ja
+INFO:rnns:make_data:start indexing
+INFO:rnns:make_data:1812 sentences loaded
+INFO:rnns:make_data:size dic src: 50001
+INFO:rnns:make_data:size dic tgt: 50001
+INFO:rnns:make_data:#tokens src: 45002   of which 945 (2.099907%) are unknown
+INFO:rnns:make_data:#tokens tgt: 47674   of which 488 (1.023619%) are unknown
+INFO:rnns:make_data:loading dev data from /loquat/otsuki/data/NMT/ASPEC-EJ/dev.en and /loquat/otsuki/data/NMT/ASPEC-EJ/dev.ja
+INFO:rnns:make_data:start indexing
+INFO:rnns:make_data:1783 sentences loaded
+INFO:rnns:make_data:size dic src: 50001
+INFO:rnns:make_data:size dic tgt: 50001
+INFO:rnns:make_data:#tokens src: 44633   of which 907 (2.032129%) are unknown
+INFO:rnns:make_data:#tokens tgt: 47400   of which 475 (1.002110%) are unknown
